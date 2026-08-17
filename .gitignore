@@ -1,0 +1,10 @@
+*.pth
+*.pkl
+*.dat
+*.npy
+*.json
+*.mov
+*.csv
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
